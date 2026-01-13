@@ -1,0 +1,3 @@
+[submodule "zebROS/src/ros_networktables_bridge_host"]
+	path = zebROS/src/ros_networktables_bridge_host
+	url = git@github.com:frc-88/ros_networktables_bridge_host.git
