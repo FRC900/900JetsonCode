@@ -11,7 +11,7 @@ def generate_launch_description():
             PathJoinSubstitution([
                 FindPackageShare('ros_networktables_bridge_host'),
                 'launch',
-                'nt_client.launch'
+                'nt_client.launch.py'
             ])
         ),
         launch_arguments={'nt_host': '172.25.160.1'}.items()
@@ -20,7 +20,6 @@ def generate_launch_description():
     pinger = ExecuteProcess(
         cmd=['python3', PathJoinSubstitution([
             FindPackageShare('ros_nt_bridge'),
-            'src',
             'pinger.py'
         ])],
         output='screen'
