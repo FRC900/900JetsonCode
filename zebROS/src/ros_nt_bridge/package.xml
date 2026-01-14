@@ -1,20 +1,21 @@
 <?xml version="1.0"?>
-<package format="2">
-  <name>rosbridge</name>
-  <version>1.0.0</version>
-  <description>rosbridge</description>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>ros_nt_bridge</name>
+  <version>0.0.0</version>
+  <description>ros_nt_bridge</description>
   <maintainer email="todo@todo.com">900</maintainer>
 
   <license>Apache-2.0</license>
-  <buildtool_depend>ament</buildtool_depend>
-  <build_depend>cmake_modules</build_depend>
-  <exec_depend>message_runtime</exec_depend>
   
-  <depend>roscpp</depend>
-  <depend>rospy</depend>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+  
   <depend>ros_networktables_bridge_host</depend>
-
   <depend>geometry_msgs</depend>
-  <depend>rosbag</depend>
   <depend>sensor_msgs</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
 </package>
