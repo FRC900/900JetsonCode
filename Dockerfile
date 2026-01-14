@@ -31,4 +31,4 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 # zebracorns-specific setup
-RUN echo "source /home/ubuntu/900RobotCode/zebROS_ws/command_aliases.sh" >> /home/ubuntu/.bashrc
+RUN echo "source /home/ubuntu/900JetsonCode/zebROS/scripts/command_aliases.sh" >> /home/ubuntu/.bashrc
