@@ -9,4 +9,4 @@ docker run "$@" -it --net=host -v /tmp/.X11-unix:/tmp/.X11-unix \
   -v "$CODE_DIR":/home/ubuntu/900JetsonCode \
   -w /home/ubuntu/900JetsonCode \
   --name jetson-dev \
-  -e DISPLAY=$DISPLAY -e NVIDIA_DRIVER_CAPABILITIES=all --privileged --user ubuntu frc900/jetson-2026:latest /bin/bash
+  -e DISPLAY=$DISPLAY -e NVIDIA_DRIVER_CAPABILITIES=all --privileged --user ubuntu giragon6/jetson-zebros-2026-temp:latest /bin/bash
