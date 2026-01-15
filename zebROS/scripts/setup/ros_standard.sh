@@ -15,6 +15,15 @@ export ROS_IP=`ip route get 10.9.0.1 | sed 's/ via [[:digit:]]\+\.[[:digit:]]\+\
 # export PYTHONPATH=$PYTHONPATH:/opt/ros/noetic/local/lib/python3.10/dist-packages
 # export PYTHONPATH=$PYTHONPATH:/opt/ros/noetic/local/lib/python3.10/site-packages
 
+export COLCON_INSTALL_PATH=/home/ubuntu/900JetsonCode/zebROS/src/install
+
+if [ -d "$COLCON_INSTALL_PATH" ] ; then
+  echo "Sourcing colcon install..."
+	source $COLCON_INSTALL_PATH/setup.bash
+else 
+	echo "colcon install not found! Make sure to run natbuild."
+fi
+
 if [ $ROS_IP == "10.9.0.9" ] ; then
 	export LD_PRELOAD=/usr/lib/aarch64-linux-gnu/libgomp.so.1
 #        echo "Resetting time on secondary Jetson"
